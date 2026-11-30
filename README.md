@@ -25,11 +25,11 @@ The bootloader, partition table and application writes passed verification on th
 
 The `v0.8.0` label identifies the web flasher. Each firmware update uses a dedicated binary-only ZIP. Review its contents and readable strings for sensitive data and attribution before updating the flasher's accepted checksums.
 
-## November 26, 2026 · C5 prototype enclosure release
+## November 30, 2026 · C5 prototype enclosure v0.1.2
 
-The fit-tested prototype gives the community a starting point for custom cases. The **v0.1.0** package includes editable STEP files and Bambu P2S print projects for magnetic and screw-lid variants, released under CERN-OHL-P-2.0.
+The latest enclosure release has 40 mm Wi-Fi antenna spacing on each side, a wider OLED window, and open magnet pockets. Print the magnetic base and lid completely, then check polarity and glue the magnets in place. Its ZIP includes editable STEP files for the magnetic and screw-lid cases, print notes, and the CERN-OHL-P-2.0 license. This revision has passed CAD checks; physical fit testing is still pending. The earlier v0.1.0 Bambu print projects use older geometry.
 
-- [Download the enclosure files and read the print notes](https://github.com/Hellz0wnzJ00/hellzgate/releases/tag/enclosure-v0.1.0)
+- [Download the latest enclosure files and read the print notes](https://github.com/Hellz0wnzJ00/hellzgate/releases/tag/enclosure-v0.1.2)
 - [Watch the prototype demo](https://hellzgate.com/#enclosure)
 
 ### C5 prototype gallery
