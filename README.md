@@ -11,6 +11,8 @@
 
 **An independent, multi-node wireless research platform built around ESP32-C5 hardware.**
 
+HellzGate is operated by **HellzGate LLC**, a Massachusetts limited liability company formed on December 4, 2026.
+
 HellzGate is the platform. **C5 FullGate** is the first planned public product, with **C5 MiniGate** planned as a later direction.
 
 🌐 **[hellzgate.com](https://hellzgate.com)** · 💬 **[Discord](https://discord.gg/hellzgate)** · ✉️ **[HellzGateHQ@gmail.com](mailto:HellzGateHQ@gmail.com)**
@@ -278,6 +280,6 @@ This repository is the public home of the project website and public development
 
 **A project by Hellz.**
 
-© 2026 HellzGate. All rights reserved.
+© 2026 HellzGate LLC. All rights reserved.
 
 
