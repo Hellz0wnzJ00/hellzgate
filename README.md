@@ -1,6 +1,6 @@
 # HellzGate
 
-> **November 20: The first C5 FullGate boards are here.** Board 001 passed initial bench checks; beta field testing comes next. [See the board update](#c5-beta-update).
+> **C5 FullGate v0.8.4 Beta is live.** [Read the wired firmware update and bench results](#wired-firmware-beta) or [open the web flasher](https://hellzgate.com/flash.html).
 
 ![MCU](https://img.shields.io/badge/MCU-ESP32--C5-ff2233)
 ![Firmware](https://img.shields.io/badge/Firmware-C%20%2F%20ESP--IDF-00599C)
@@ -19,13 +19,24 @@ HellzGate is the platform. **C5 FullGate** is the first planned public product, 
 
 ---
 
-## November 26, 2026 · FullGate C5 Web Flasher v0.8.0
+<a id="wired-firmware-beta"></a>
+## December 6, 2026 · C5 FullGate wired firmware v0.8.4 Beta
 
-The [HellzGate Project Web Flasher](https://hellzgate.com/flash.html) uses desktop Chrome or Edge to flash a loose XIAO ESP32-C5 over USB. Beta testers receive the firmware package separately. Select your verified binary ZIP, choose **Master** or **Node**, and verify the connected module before writing. The browser checks the ZIP and each image against the expected checksums. The package stays in the browser.
+**Update All Nodes** is now in the Master’s local dashboard. Install v0.8.4 on M1 and each wired node once over USB. For subsequent compatible releases, flash M1, stop the survey and choose **Update All Nodes**. M1 carries the node image and sends it over I²C, so the phone can stay on the board’s hotspot without internet. The [web flasher](https://hellzgate.com/flash.html) carries the latest version and one rollback.
 
-The bootloader, partition table and application writes passed verification on the bench. The Wired I²C M2 package is for beta testing, with firmware startup and field validation still in progress.
+| Change | What it does |
+| --- | --- |
+| Channel assignments | M1 splits Wi-Fi channels among online wired nodes. Each sweeps its assignment from its own offset. The schedule adds extra visits to channels 1, 6, 11, 44 and 157. |
+| Hidden access points | The survey can record an AP by BSSID even when it advertises an empty network name. |
+| Survey modes | Choose **Wi-Fi Only** or **Mixed (Wi-Fi + BLE)** for the array in the WebUI. The current hosted Master enables the dashboard hotspot at boot. |
 
-The `v0.8.0` label identifies the web flasher. Each firmware update uses a dedicated binary-only ZIP. Review its contents and readable strings for sensitive data and attribution before updating the flasher's accepted checksums.
+**Bench results**
+
+- The updater detected all nine wired nodes. N1 and N2 updated over I²C. The dashboard identified the seven older nodes as needing USB.
+- In a fresh run with no GPS fix, Stop closed the CSV with 7,813 rows saved. The log recorded 11 incoming records dropped during the transition. Start created a new session.
+- After a power cycle, we stopped a resumed run while GPS was searching. The dashboard reached **Stopped**, then **Recording** when we pressed Start. More field logs will help us tune the scan schedule.
+
+**Beta credits** — Thanks to **OnlyFin**, **Frostbyte**, **Kal at Valley Tech**, and **BigJake** for testing, sharing logs and helping dial in the wired beta.
 
 ## November 30, 2026 · C5 prototype enclosure v0.1.2
 
