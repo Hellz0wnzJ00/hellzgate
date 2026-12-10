@@ -2,7 +2,7 @@
 
 [Download the CYD User Guide (PDF, 6 pages)](https://github.com/Hellz0wnzJ00/hellzgate/raw/refs/heads/main/docs/cyd/HellzGate-CYD-User-Guide.pdf)
 
-Use a Cheap Yellow Display (CYD) as a touchscreen for your wired FullGate. The CYD connects over local Wi-Fi. The master board (M1) runs the survey and saves the CSV to its own microSD card.
+Use a Cheap Yellow Display (CYD) as a touchscreen for your wired FullGate. The CYD connects directly to M1’s Wi-Fi hotspot, so you can use the panel without internet access. The master board (M1) runs the survey and saves the CSV to its own microSD card.
 
 > **Bench build · HellzGate CYD Control Panel 0.2**  
 > The panel has compiled and passed host-side checks. Touch, display, reconnect and live commands still need an on-device test. This guide follows the wired M1 v0.8.4 Beta interface. Pairing with v0.8.4.1 is unverified.
