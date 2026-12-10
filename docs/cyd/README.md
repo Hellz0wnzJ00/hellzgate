@@ -1,5 +1,7 @@
 # HellzGate C5 · CYD touchscreen setup
 
+[Download the CYD User Guide (PDF, 6 pages)](https://github.com/Hellz0wnzJ00/hellzgate/raw/refs/heads/main/docs/cyd/HellzGate-CYD-User-Guide.pdf)
+
 Use a Cheap Yellow Display (CYD) as a touchscreen for your wired FullGate. The CYD connects over local Wi-Fi. The master board (M1) runs the survey and saves the CSV to its own microSD card.
 
 > **Bench build · HellzGate CYD Control Panel 0.2**  
