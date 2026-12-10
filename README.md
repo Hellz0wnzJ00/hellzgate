@@ -36,6 +36,8 @@ HellzGate is the platform. **C5 FullGate** is the first planned public product, 
 - In a fresh run with no GPS fix, Stop closed the CSV with 7,813 rows saved. The log recorded 11 incoming records dropped during the transition. Start created a new session.
 - After a power cycle, we stopped a resumed run while GPS was searching. The dashboard reached **Stopped**, then **Recording** when we pressed Start. More field logs will help us tune the scan schedule.
 
+**Touchscreen setup:** [Connect a CYD to your FullGate](docs/cyd/README.md) for the Control Panel 0.2 bench build, hotspot pairing and first survey.
+
 **Beta credits** — Thanks to **OnlyFin**, **Frostbyte**, **Kal at Valley Tech**, and **BigJake** for testing, sharing logs and helping dial in the wired beta.
 
 ## November 30, 2026 · C5 prototype enclosure v0.1.2
