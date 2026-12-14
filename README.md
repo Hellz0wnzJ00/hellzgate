@@ -11,7 +11,7 @@
 
 **An independent, multi-node wireless research platform built around ESP32-C5 hardware.**
 
-HellzGate is operated by **HellzGate LLC**, a Massachusetts limited liability company formed on December 4, 2026.
+HellzGate is operated by **HellzGate LLC**.
 
 HellzGate is the platform. **C5 FullGate** is the first planned public product, with **C5 MiniGate** planned as a later direction.
 
@@ -95,7 +95,7 @@ This is an initial hardware and workflow checkpoint. Longer field sessions, run 
 
 **Released October 2, 2026 · Master + scanner/node firmware for ESP32-C5.**
 
-The **HellzGate Project by Hellz (Sean Clossey)** has released its ESP-NOW Cluster Firmware beta under MIT. Explore the code, fork it, adapt it to your hardware and share what you learn.
+The **HellzGate Project by Hellz** has released its ESP-NOW Cluster Firmware beta under MIT. Explore the code, fork it, adapt it to your hardware and share what you learn.
 
 - [Source, build instructions and known limitations](https://github.com/Hellz0wnzJ00/hellzgate-espnow-cluster)
 - [v0.1.0-beta.1 source download and release notes](https://github.com/Hellz0wnzJ00/hellzgate-espnow-cluster/releases/tag/v0.1.0-beta.1)
@@ -106,7 +106,7 @@ The source includes ESP32-C5 master and scanner configurations for passive Wi-Fi
 
 > Some people spoon, we fork. Have fun and be safe! - Hellz
 
-For education, research and authorized testing. Provided as-is under MIT. Please credit the HellzGate Project by Hellz (Sean Clossey) and link back when you build on it. The MIT license applies to the separate ESP-NOW repository; it does not relicense this website or private project material.
+For education, research and authorized testing. Provided as-is under MIT. Please credit the HellzGate Project by Hellz and link back when you build on it. The MIT license applies to the separate ESP-NOW repository; it does not relicense this website or private project material.
 
 ## Start here: enable or disable the setup hotspot
 
