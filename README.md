@@ -84,6 +84,6 @@ Shopify should be checked against the latest verified hardware documentation.
 
 ---
 
-**Designed & developed by Hellz (Sean Clossey).**
+**Designed & developed by Hellz.**
 
-© 2026 Sean Clossey (HellzGate). All rights reserved. The HellzGate C5 firmware, hardware design, and companion app are proprietary. This repository is the public home for the project — product info, updates, and links only.
+© 2026 Hellz (HellzGate). All rights reserved. The HellzGate C5 firmware, hardware design, and companion app are proprietary. This repository is the public home for the project — product info, updates, and links only.
