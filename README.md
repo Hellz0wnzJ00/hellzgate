@@ -94,6 +94,6 @@ This repository is the public home of the project website and public development
 
 ---
 
-**Designed and developed by Hellz (Sean Clossey).**
+**Designed and developed by Hellz.**
 
-© 2026 Sean Clossey / HellzGate. All rights reserved.
+© 2026 Hellz / HellzGate. All rights reserved.
