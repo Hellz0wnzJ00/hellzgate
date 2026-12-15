@@ -40,12 +40,12 @@ HellzGate is the platform. **C5 FullGate** is the first planned public product, 
 
 **Beta credits** — Thanks to **OnlyFin**, **Frostbyte**, **Kal at Valley Tech**, and **BigJake** for testing, sharing logs and helping dial in the wired beta.
 
-## November 30, 2026 · C5 prototype enclosure v0.1.2
+## HellzGate C5 Enclosure
 
-The latest enclosure release has 40 mm Wi-Fi antenna spacing on each side, a wider OLED window, and open magnet pockets. Print the magnetic base and lid completely, then check polarity and glue the magnets in place. Its ZIP includes editable STEP files for the magnetic and screw-lid cases, print notes, and the CERN-OHL-P-2.0 license. This revision has passed CAD checks; physical fit testing is still pending. The earlier v0.1.0 Bambu print projects use older geometry.
+The current enclosure pairs the printed base with the HellzGate logo lid. Both halves take four press-in magnets. The release includes the Bambu Studio 3MF project, assembly notes, and the CERN-OHL-P-2.0 license.
 
-- [Download the latest enclosure files and read the print notes](https://github.com/Hellz0wnzJ00/hellzgate/releases/tag/enclosure-v0.1.2)
-- [Watch the prototype demo](https://hellzgate.com/#enclosure)
+- [Download the enclosure print project and assembly notes](https://github.com/Hellz0wnzJ00/hellzgate/releases/tag/enclosure-v0.1.3)
+- [Project Resources](https://hellzgate.com/resources.html#enclosure)
 
 ### C5 prototype gallery
 
@@ -164,9 +164,9 @@ These earlier bench results are retained as history. Subsequent field results ar
 
 ## From working prototypes to FullGate
 
-HellzGate was developed through two working engineering platforms. V1 and V2 were used to prove the multi-node concept and uncover practical lessons in power, communication, integration, firmware, and mechanical design. They are retired field-test prototypes and are not products for sale.
+HellzGate was developed through two working engineering platforms. These prototypes were used to prove the multi-node concept and uncover practical lessons in power, communication, integration, firmware, and mechanical design. They are retired field-test prototypes and are not products for sale.
 
-![HellzGate V1 and V2 field-tested prototypes](prototype-v1-v2-field-tested.png)
+![Retired HellzGate engineering prototypes](prototype-v1-v2-field-tested.png)
 
 The lessons from those boards informed C5 FullGate, the first planned public HellzGate product.
 
@@ -242,8 +242,7 @@ The [`examples/`](examples/) directory contains small, standalone Arduino, ESP-I
 
 | Area | Status |
 |---|---|
-| V1 field prototype | Retired after development testing |
-| V2 field prototype | Retired after development testing |
+| Earlier field prototypes | Retired after development testing |
 | FullGate schematic | Complete |
 | FullGate layout, routing, and manufacturing preparation | First five C5 boards received; board 001 passed initial bench checks |
 | FullGate validation hardware | Nine-scanner bench and field logging completed on earlier setups; new board passed an initial five-minute standalone run |
@@ -256,7 +255,7 @@ The [`examples/`](examples/) directory contains small, standalone Arduino, ESP-I
 
 ## Start-to-finish roadmap
 
-- [x] Build and field-test the V1 and V2 engineering prototypes; retire both as development hardware.
+- [x] Build and field-test both engineering prototypes and retire them as development hardware.
 - [x] Complete FullGate design, routing, design checks, and manufacturing preparation.
 - [x] Confirm production placement and order five validation boards.
 - [x] Test the Wi-Fi/BLE firmware foundation, record integrity, counting, and deduplication on real hardware.
