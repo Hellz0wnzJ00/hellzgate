@@ -1,6 +1,6 @@
 # HellzGate
 
-> **C5 FullGate v0.8.4 Beta is live.** [Read the wired firmware update and bench results](#wired-firmware-beta) or [open the web flasher](https://hellzgate.com/flash.html).
+> **HellzGate firmware.** [Open the Web Flasher for current downloads](https://hellzgate.com/flash.html) or [read the v0.8.4 beta bench results](#wired-firmware-beta).
 
 ![MCU](https://img.shields.io/badge/MCU-ESP32--C5-ff2233)
 ![Firmware](https://img.shields.io/badge/Firmware-C%20%2F%20ESP--IDF-00599C)
@@ -20,9 +20,9 @@ HellzGate is the platform. **C5 FullGate** is the first planned public product, 
 ---
 
 <a id="wired-firmware-beta"></a>
-## December 6, 2026 · C5 FullGate wired firmware v0.8.4 Beta
+## December 6, 2026 · HellzGate firmware v0.8.4 Beta for C5 FullGate
 
-**Update All Nodes** is now in the Master’s local dashboard. Install v0.8.4 on M1 and each wired node once over USB. For subsequent compatible releases, flash M1, stop the survey and choose **Update All Nodes**. M1 carries the node image and sends it over I²C, so the phone can stay on the board’s hotspot without internet. The [web flasher](https://hellzgate.com/flash.html) carries the latest version and one rollback.
+**Update All Nodes** is now in the Master’s local dashboard. Install v0.8.4 on M1 and each wired node once over USB. For subsequent compatible releases, flash M1, stop the survey and choose **Update All Nodes**. M1 carries the node image and sends it over I²C, so the phone can stay on the board’s hotspot without internet. See the [Web Flasher](https://hellzgate.com/flash.html) for current downloads.
 
 | Change | What it does |
 | --- | --- |
@@ -38,7 +38,7 @@ HellzGate is the platform. **C5 FullGate** is the first planned public product, 
 
 **Touchscreen setup:** [Connect a CYD to your FullGate](docs/cyd/README.md) for the Control Panel 0.2 bench build, hotspot pairing and first survey.
 
-**Beta credits** — Thanks to **OnlyFin**, **Frostbyte**, **Kal at Valley Tech**, and **BigJake** for testing, sharing logs and helping dial in the wired beta.
+**Beta credits** — Thanks to **OnlyFin**, **Frostbyte**, **Kal at Valley Tech**, and **BigJake** for testing, sharing logs and helping dial in the I²C beta.
 
 ## HellzGate C5 Enclosure
 

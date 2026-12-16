@@ -5,7 +5,7 @@
 Use a Cheap Yellow Display (CYD) as a touchscreen for your wired FullGate. The CYD connects directly to M1’s Wi-Fi hotspot, so you can use the panel without internet access. The master board (M1) runs the survey and saves the CSV to its own microSD card.
 
 > **Bench build · HellzGate CYD Control Panel 0.2**  
-> The panel has compiled and passed host-side checks. Touch, display, reconnect and live commands still need an on-device test. This guide follows the wired M1 v0.8.4 Beta interface. Pairing with v0.8.4.1 is unverified.
+> The panel has compiled and passed host-side checks. Touch, display, reconnect and live commands still need an on-device test. This guide follows the M1 interface in HellzGate firmware v0.8.4 Beta for the I²C cluster. Pairing with v0.8.4.1 is unverified.
 
 **Already have Control Panel 0.2 on the display?** Start with [Connect to your Gate](#connect-to-your-gate).  
 **New display or different firmware?** Start with [Prepare the display](#prepare-the-display).
